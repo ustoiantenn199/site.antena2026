@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Устои Антен</title>
+
+  <style>
+    body {
+      background-color: #e6f2ff;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    h1 {
+      color: darkblue;
+    }
+
+    img {
+      width: 300px;
+      border-radius: 10px;
+      margin: 10px;
+    }
+
+    .btn {
+      display: block;
+      margin: 10px auto;
+      padding: 12px 25px;
+      width: 200px;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .call {
+      background-color: green;
+    }
+
+    .whatsapp {
+      background-color: #25D366;
+    }
+  </style>
+
+</head>
+<body>
+
+  <h1>📡 Устои Антен</h1>
+
+
+  <p>Насб, танзим ва таъмири Антенҳо</p>
+
+  <button class="btn call" onclick="callMe()">Занг зан</button>
+
+  <a class="btn whatsapp" href="https://wa.me/79385269099" target="_blank">
+    WhatsApp навис
+  </a>
+
+  <script>
+    function callMe() {
+      alert("Телефон: +79385269099");
+    }
+  </script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сайти ман</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background: #222;
+    color: white;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: orange;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    color: white;
+}
+
+/* Button */
+.btn {
+    background: orange;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: red;
+    color: white;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+.footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* 📱 RESPONSIVE (телефон) */
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+</style>
+</head>
+<head>
+    <style>
+
+    body {
+        background: ;
+    }
+
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Logo</h2>
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<div class="hero">
+    <h1>Хуш омадед!</h1>
+    <p>Сайти зебои ман 😎</p>
+    <button class="btn"></button><p>👋 Салом! Ман Парвизҷон ҳастам — устои касбӣ дар соҳаи антенна ва телевизор.
+
+📡 Таҷрибаи хуб дорам дар:
+✔ Таъмир ва насби антенна
+✔ Танзим ва сабти каналҳо
+✔ Насби телевизор дар девор
+
+⚡ Кори худро бо сифат ва масъулият иҷро мекунам.
+⏱ Зуд ва боэътимод хизмат мерасонам.
+
+📞 Барои фармоиш занг занед ё дар WhatsApp нависед.</p>
+</div>
+</div>
+
+</body>
+</html>
+<div class="cards">
+    <!-- Box 1 -->
+    <div class="card" onclick="toggleBox('img1')">
+    <h3>ТАЪМИР ВА НАСБИ АНТЕННА</h3>
+    <p>Зер кун → расм мебарояд</p>
+
+    <img id="img1" src="sky_installs_1_1200x800_1_fab82fcc3d.jpeg" style="display:none;width:200px">
+    </div>
+
+    <!-- Box 2 -->
+    <div class="card" onclick="toggleBox('img2')">
+    <h3>НАСБИ ТЕЛЕВИЗОР ДАР ДЕВОР</h3>
+    <p>Зер кун → расм мебарояд</p>
+
+    <img id="img2" src="montag-televizora-vinnica-1.jpg" style="display:none;width:200px">
+</div>
+
+<div class="card" onclick="toggleBox('box3')">
+    <h3>ТАНЗИМ ВА САБТИ КАНАЛҲО</h3>
+    <p>Зер кун → расм мебарояд</p>
+
+    <div id="box3" style="display:none;">
+        <img src="564x318_1.jpg" style="width:150px">
+        <img src="Zapis.jpg" style="width:150px">
+    </div>
+</div>
+
+<script>
+function toggleBox(id) {
+    let el = document.getElementById(id);
+
+    if (el.style.display === "none") {
+        el.style.display = "block";
+    } else {
+        el.style.display = "none";
+    }
+}
+</script>
